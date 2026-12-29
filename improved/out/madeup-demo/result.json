@@ -1,0 +1,21 @@
+{
+ "coef": 0.0841524948928951,
+ "control_mean": 0.5555555555555556,
+ "counts": {
+  "blank_count_in_report": 4,
+  "control": 256,
+  "estimation_n": 472,
+  "one_arm_strata_in_estimation": 0,
+  "reported_outcome_week": 476,
+  "smallest_stratum": 4,
+  "strata": 32,
+  "strata_in_estimation": 32,
+  "treated": 259,
+  "ventures": 515
+ },
+ "k": 33,
+ "n": 472,
+ "percent": 15.147449080721117,
+ "r2": 0.2278691927947022,
+ "se": 0.04136211759132503
+}

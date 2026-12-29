@@ -1,0 +1,11 @@
+switch	value in this run	default	place in the paper	other options
+strata_source	rebuild	rebuild	Section 3.2.1 (strata from region, traction score, baseline AI use); registry AEARCTR-0016746	stored
+ai_high_cutoff	3	3	Section 3.2.1: 0 to 2 use cases low, 3 or more high	any integer
+outcome_week	10	10	Table 4 notes: all outcomes measured at Week 10 (endline)	last_reported via attrition = carry_forward
+customers_threshold	1	1	Section 4.2: 'acquired customers'; the question's wording and how 'paying' was established are not printed	any integer
+attrition	drop	drop	Table 4: N = 479; Table A1: 479 of 515 answered in Week 10; Figure A4 note	carry_forward (diagnostic)
+item_blank	drop	drop	Not stated; N = 479 equals the Week 10 respondents, so no blanks seem to exist	none other
+controls	none	none	Table 4 notes: strata fixed effects only	list of baseline columns (diagnostic)
+se_type	HC1	HC1	Section 4.3: clustered at the firm level; Table 3 notes: robust at the firm level; identical with one row per firm	HC0, HC2, HC3, cluster_stratum
+control_mean_sample	estimation	estimation	Table 4: 'Control Mean' printed under 'Observations 479'	all_control
+percent	coef / control mean	coef / control mean	Section 5.3: '11 percentage points (18%)'	none

@@ -1,0 +1,13 @@
+Search for materials published since the score (2026-12-23), study 1576. Done Tue Dec 29 02:33:54 PST 2026. Seven requests.
+
+1. gh search repos "Mapping AI into Production": 0 results.
+2. gh search repos "AI Founder Sprint": 0 results.
+3. python3 tools/datacite_search.py (title and authors): 0 candidates.
+4. https://kimhyunjin.com/research: no answer (connection failed).
+5. https://www.kimhyunjin.com/research: answered. The paper is listed as "April 2026. R&R, Management Science", linked to SSRN 6513481 only. No data, code or replication link on the page (its only data-like link is an unrelated older PDF).
+   Note: "April 2026" may name a version newer than the one scored (INSEAD Working Paper 2026/20/STR, March 30, 2026). It is on SSRN only, which is never opened by rule.
+6. https://www.socialscienceregistry.org/trials/16746 (AEA RCT Registry, AEARCTR-0016746): answered. Outcomes, strata and design only. "Analysis Plan" section empty; no data or code. Experimental design details "Not available".
+7. Zenodo API, title in quotes: 0 hits.
+
+Not searched by script: OSF and Harvard Dataverse (refused at the first look; Dataverse down until about 4 January). INSEAD pages refused at the first look and were seen in the project lead's browser on 2026-12-23 (no data or code).
+Result: nothing new. Route 3 (code from the paper, data private).

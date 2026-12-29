@@ -1,0 +1,10 @@
+{
+ "_about": "Printed values of the paper (Table 4, column 3; section 5.3). Kept in test/ only. Used here only for the conversion step on printed values (T5) and, by compare_to_paper.py, for a future run on the authors' file.",
+ "coef": 0.110,
+ "se": 0.041,
+ "n": 479,
+ "control_mean": 0.626,
+ "r2": 0.174,
+ "percent_printed": 18,
+ "percentage_points_printed": 11
+}

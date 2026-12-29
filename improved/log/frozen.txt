@@ -1,0 +1,96 @@
+FROZEN NOTE, study 1576, "Mapping AI into Production: A Field Experiment on Firm Performance"
+(Hyunjin Kim, Dahyeon Kim and Rembrand Koning, INSEAD Working Paper 2026/20/STR, March 30, 2026).
+Written Tue Dec 29 02:35:07 PST 2026 (clock from `date`), before any code was written or run.
+
+WHAT THIS BUILD IS
+Code alone, written from the paper (route 3). The startups' answers are private to the authors; no package exists
+(log/search.txt). The code runs here only on made-up files. Made-up data never give a number of the paper, and the
+pipeline's output on them is never compared with the paper's numbers. Level sought: 4, mark "our code, never run on
+the authors' data".
+
+MAIN NUMBER AND ITS PLACE
+Treated startups are 11 percentage points (18 percent) more likely to have acquired paying customers at endline.
+Table 4, column 3 "Has Customers": Treatment 0.110***, standard error (0.041), Strata FE yes, Observations 479,
+Control Mean 0.626, R2 0.174. Text, section 5.3: "11 percentage points (18%) more likely to have acquired paying
+customers (p < 0.01)". Abstract: "18% more likely to acquire paying customers".
+The 18 percent is the coefficient over the control mean: 0.110 / 0.626 = 0.1757 (a stated step on printed values).
+Side numbers of the same table (for whoever runs the code on the real file): Product Launched 0.047 (0.025), control
+mean 0.885; Has Revenue -0.027 (0.039), 0.481; Has Investment 0.039 (0.038), 0.296; all N = 479.
+
+MATCH RULE (in force for a run on the real file, not used on made-up data)
+Within 4 percent in levels and the same direction; AND, when the number has one or two digits or the band would also
+pass a wrong variant or "no effect", it must round to the printed digits. Both conditions hold together. A number that
+rounds to the printed one but lies outside the 4 percent band is a miss. Here: coefficient within 0.1056 to 0.1144 and
+rounding to 0.110; standard error reported beside it (printed 0.041); N must be 479 (first gate); the percent must
+round to 18.
+The only check against a printed value run here: the conversion step on printed values, 0.110 / 0.626 must round
+to 18 percent (test only; it adds nothing to the level).
+
+INPUTS (none obtainable; described for whoever holds them)
+1. Venture file, one row per venture of the experimental sample (515: research consent and baseline data in weeks 1
+   and 2, section 3.1): venture id, region (4: Middle East and Africa, Americas, Asia-Pacific, Europe), baseline
+   product launched, has revenue, has investment (0/1), baseline number of AI use cases, assigned stratum, treatment
+   (255 treated, 260 control, section 3.2.1).
+2. Weekly progress reports, one row per venture-week submitted (weeks 1 to 7 and 10; no survey in weeks 8 and 9,
+   notes to Figures A6 and A7; Table A1), with the number of customers reported that week (section 4.1, item 1).
+Column names are unknown: a mapping in code/config.json gives them.
+
+STEPS (equation 1, section 4.3; Table 4 notes)
+a. Strata: region x traction score (launched + revenue + investment, 0 to 3) x baseline AI use (high when 3 or more
+   use cases, low when 0 to 2) = up to 32 cells (section 3.2.1; registry AEARCTR-0016746).
+b. Outcome "Has Customers" = 1 when the number of customers reported at Week 10 is above zero, else 0.
+c. Sample: ventures with a Week 10 report (Table 4: N = 479; Table A1: 479 of 515 answered in Week 10; Figure A4:
+   "N = 479 ventures with non-missing endline data").
+d. OLS of the outcome on the treatment dummy and stratum fixed effects; standard errors "clustered at the firm
+   level, the unit of randomization" (section 4.3), "robust standard errors at the firm" (Table 3 notes). With one
+   row per firm, Stata's cluster(firm) and robust (HC1) errors are identical: N/(N-K) times the sandwich, since the
+   cluster factor G/(G-1) x (N-1)/(N-K) equals N/(N-K) when G = N.
+e. Control mean: plain mean of the outcome among control ventures of the estimation sample.
+f. Percent = coefficient / control mean x 100.
+
+CHOICES THE PAPER LEAVES OPEN (switch name = option chosen; why; others available)
+ 1 strata_source = "rebuild" from baseline columns (section 3.2.1 defines them). Other: "stored" (an assigned stratum
+   column, if the file has one). The run stops if a stored column exists and disagrees with the rebuilt one.
+ 2 ai_high_cutoff = 3 use cases (section 3.2.1: 0 to 2 low, 3 or more high).
+ 3 outcome_week = 10 (Table 4 notes: "All outcomes are measured at Week 10"). Other: "last_reported" (last week a
+   venture answered), a diagnostic only.
+ 4 customers_threshold = 1 (has customers when the count is 1 or more). The paper says "paying customers" but the
+   question's wording is not printed (flag of the score); the count reported is used as is. Other: any integer.
+ 5 attrition = "drop" (ventures without a Week 10 report are left out; N = 479 of 515). Other: "carry_forward" the
+   last reported count (diagnostic only; it would give N above 479).
+ 6 item_blank = "drop" (a Week 10 report with a blank customer count is left out). The paper does not say; with
+   N = 479 equal to the Week 10 respondents, no such blanks seem to exist in the real file.
+ 7 controls = none beyond strata fixed effects (Table 4 notes: "All specifications include strata fixed effects";
+   no other row in Table 4). Other: a list of baseline columns (for example baseline has customers), diagnostic.
+ 8 se_type = "HC1" (equal to Stata cluster by firm with one row per firm, step d). Others: "HC0", "HC2", "HC3",
+   "cluster_stratum" (diagnostics).
+ 9 control_mean_sample = "estimation" (control ventures in the N = 479 sample; the table's "Control Mean" sits under
+   "Observations 479"). Other: "all_control" (all 260, baseline-only rows excluded since the outcome is at Week 10,
+   so in practice the same set unless attrition = carry_forward).
+10 singleton strata: kept as fixed effects; a stratum with one arm only after attrition adds no information but stays
+   (Stata reg with i.stratum does the same). Minimum six per stratum at assignment (section 3.2.1).
+
+TESTS THAT MUST PASS ON MADE-UP FILES
+ T1 The pipeline's coefficient equals an independent estimate written in test/ (within-stratum demeaning with
+    numpy, no statsmodels), to 1e-9; its HC1 standard error equals a hand-built sandwich to 1e-9.
+ T2 With one row per firm, HC1 equals statsmodels' cluster-by-firm error to 1e-9.
+ T3 Over many made-up samples with a known true effect, the mean estimate lies near that effect and the 95 percent
+    interval covers it about 95 percent of the time.
+ T4 N equals the count of ventures with a Week 10 report and a non-blank count; strata count and minimum size are
+    reported.
+ T5 Conversion on printed values: round(100 x 0.110 / 0.626) = 18.
+ T6 A clean copy in mktemp -d gives the same out/ files.
+TESTS THAT MUST FAIL (planted errors; each must break T1 or T4)
+ P1 wrong filter: outcome taken at Week 7 instead of Week 10.
+ P2 wrong merge key: weekly reports joined to ventures by row position instead of venture id.
+ P3 wrong threshold: has customers when the count is 0 or more.
+ P4 wrong aggregation: strata fixed effects left out (pooled OLS).
+ P5 wrong stratum: traction score built with has customers in place of has investment.
+
+WHAT I HAD SEEN BEFORE WRITING THIS
+The printed numbers above (Table 4, Tables A1 and A2, Table 2, sections 3 to 5, the registry entry). No result of
+ours exists or can exist on the real data.
+
+ADDED Tue Dec 29 02:35:48 PST 2026 (before any code): correction of two places named above. The notes on weeks 8 and 9 are those of Figures 5 and 6
+(AI use cases and tasks), not "Figures A6 and A7". "Robust standard errors at the firm level" is in the notes of Table 3. Nothing else changes.
+ADDED Tue Dec 29 02:35:52 PST 2026: the line above is wrong in one place. The figures are 5 (AI use cases) and 7 (tasks), not 5 and 6.

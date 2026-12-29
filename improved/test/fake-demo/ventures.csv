@@ -1,0 +1,516 @@
+venture_id,region,product_launched_bl,has_customers_bl,has_revenue_bl,has_investment_bl,ai_use_cases_bl,team_size,stratum,treatment
+V1007,Middle East and Africa,1,0,0,1,2,3,31,0
+V1024,Asia-Pacific,1,1,1,1,5,5,5,0
+V1042,Americas,0,1,1,1,1,4,4,1
+V1067,Americas,0,0,0,0,2,2,18,0
+V1078,Middle East and Africa,1,1,1,1,5,4,3,0
+V1105,Asia-Pacific,0,0,0,0,0,6,22,0
+V1119,Americas,1,0,0,1,2,2,4,0
+V1132,Europe,0,0,0,0,2,2,11,1
+V1145,Middle East and Africa,0,0,0,0,2,3,29,0
+V1146,Asia-Pacific,0,1,1,0,1,1,15,0
+V1166,Americas,0,0,0,0,2,2,18,0
+V1184,Europe,1,1,1,0,1,2,21,1
+V1202,Middle East and Africa,0,1,1,1,3,6,23,1
+V1221,Europe,0,0,0,0,1,5,11,1
+V1227,Middle East and Africa,0,0,0,1,5,5,10,0
+V1241,Europe,1,1,0,1,2,6,21,1
+V1292,Asia-Pacific,0,0,0,0,1,4,22,0
+V1316,Americas,0,1,0,0,5,3,2,1
+V1319,Europe,0,1,1,1,1,4,21,0
+V1379,Europe,1,0,0,1,1,6,21,1
+V1387,Middle East and Africa,0,0,0,0,0,6,29,0
+V1401,Americas,1,1,0,0,3,4,14,1
+V1424,Middle East and Africa,0,0,0,0,0,2,29,1
+V1444,Middle East and Africa,0,1,0,0,1,4,29,1
+V1457,Europe,0,1,0,1,3,7,27,0
+V1463,Asia-Pacific,0,0,0,0,0,4,22,1
+V1471,Asia-Pacific,1,0,0,0,1,4,15,0
+V1479,Asia-Pacific,0,0,0,1,0,5,15,1
+V1490,Middle East and Africa,1,0,0,0,4,4,10,1
+V1520,Americas,0,0,0,0,0,3,18,1
+V1530,Europe,0,1,1,0,3,3,27,1
+V1535,Asia-Pacific,1,0,0,0,3,7,30,1
+V1540,Middle East and Africa,1,0,0,1,0,5,31,1
+V1551,Americas,0,1,1,0,1,5,7,1
+V1557,Americas,0,1,1,0,4,3,14,0
+V1564,Europe,1,0,0,0,2,3,12,1
+V1575,Europe,0,0,0,0,1,4,11,0
+V1580,Europe,0,1,0,0,3,3,17,1
+V1588,Europe,0,0,0,0,3,5,17,0
+V1602,Middle East and Africa,0,0,0,0,3,1,6,1
+V1611,Middle East and Africa,1,0,0,1,1,2,31,0
+V1623,Middle East and Africa,1,0,0,0,1,2,20,0
+V1626,Europe,1,1,1,1,5,3,13,0
+V1627,Europe,1,1,0,0,4,2,27,0
+V1642,Middle East and Africa,0,0,0,0,0,3,29,0
+V1647,Middle East and Africa,0,0,0,1,2,5,20,0
+V1654,Middle East and Africa,0,1,1,1,0,4,31,0
+V1731,Americas,0,0,0,0,0,3,18,1
+V1751,Europe,0,0,0,0,4,6,17,0
+V1770,Asia-Pacific,1,0,0,0,1,3,15,0
+V1779,Europe,1,1,1,1,3,4,13,0
+V1822,Asia-Pacific,0,1,1,0,2,5,15,0
+V1856,Americas,0,1,1,0,3,4,14,0
+V1873,Asia-Pacific,1,1,1,1,5,3,5,1
+V1922,Asia-Pacific,0,0,0,0,2,5,22,0
+V1935,Asia-Pacific,1,1,1,1,1,4,28,1
+V1960,Americas,0,0,0,0,4,7,2,1
+V1965,Europe,0,1,0,0,3,2,17,0
+V1966,Europe,1,0,0,0,1,3,12,1
+V1979,Asia-Pacific,1,1,1,0,3,4,1,0
+V2054,Middle East and Africa,1,1,0,1,1,4,31,0
+V2078,Europe,0,0,0,0,0,2,11,1
+V2083,Middle East and Africa,1,0,0,1,4,3,23,0
+V2105,Europe,1,0,0,0,1,3,12,1
+V2109,Middle East and Africa,0,1,0,0,1,3,29,0
+V2110,Middle East and Africa,1,0,0,0,3,4,10,0
+V2111,Middle East and Africa,0,1,0,0,2,3,29,1
+V2119,Europe,1,1,1,0,2,2,21,0
+V2123,Europe,1,1,0,0,5,2,27,0
+V2127,Middle East and Africa,0,0,0,0,1,3,29,1
+V2140,Europe,1,0,0,0,3,3,27,1
+V2145,Asia-Pacific,1,0,0,0,1,4,15,0
+V2147,Asia-Pacific,1,1,1,1,6,5,5,1
+V2160,Europe,1,1,0,1,2,4,21,1
+V2177,Middle East and Africa,0,1,0,0,1,2,29,1
+V2178,Americas,1,0,0,0,1,3,7,1
+V2207,Middle East and Africa,1,0,0,0,3,2,10,1
+V2208,Americas,1,1,0,0,1,3,7,0
+V2241,Middle East and Africa,1,1,1,1,3,6,3,0
+V2244,Europe,0,0,0,0,0,2,11,0
+V2268,Middle East and Africa,1,0,0,0,3,5,10,1
+V2271,Asia-Pacific,1,1,1,1,6,4,5,1
+V2279,Asia-Pacific,0,0,0,0,0,5,22,1
+V2287,Asia-Pacific,0,0,0,0,2,4,22,0
+V2299,Asia-Pacific,1,0,0,1,5,4,1,0
+V2346,Europe,0,0,0,0,1,2,11,0
+V2361,Middle East and Africa,0,1,0,0,2,3,29,1
+V2369,Europe,1,0,0,1,3,4,16,0
+V2372,Middle East and Africa,0,1,1,1,3,4,23,0
+V2379,Middle East and Africa,0,0,0,1,4,5,10,0
+V2394,Europe,1,1,1,1,1,3,24,0
+V2426,Americas,0,0,0,0,0,3,18,1
+V2478,Asia-Pacific,1,0,0,0,2,2,15,0
+V2518,Middle East and Africa,0,0,0,0,2,1,29,0
+V2539,Europe,1,1,1,1,4,2,13,1
+V2556,Asia-Pacific,1,1,1,1,3,2,5,1
+V2572,Europe,0,0,0,0,1,4,11,1
+V2574,Middle East and Africa,1,1,1,1,1,2,25,0
+V2600,Middle East and Africa,1,1,1,1,1,3,25,0
+V2635,Europe,1,1,0,0,5,3,27,0
+V2680,Middle East and Africa,0,0,0,0,3,1,6,1
+V2695,Middle East and Africa,1,1,1,0,6,2,23,1
+V2704,Americas,1,0,0,1,2,7,4,0
+V2707,Asia-Pacific,0,1,0,0,0,2,22,0
+V2713,Asia-Pacific,0,0,0,0,1,3,22,0
+V2715,Europe,0,1,0,0,4,6,17,0
+V2736,Asia-Pacific,0,0,0,0,5,2,9,0
+V2783,Middle East and Africa,1,1,1,1,2,3,25,1
+V2792,Middle East and Africa,0,1,1,1,1,4,31,0
+V2855,Asia-Pacific,1,1,0,0,3,3,30,1
+V2893,Americas,1,1,1,1,3,2,8,1
+V2912,Asia-Pacific,1,1,0,0,0,5,15,1
+V2916,Europe,0,1,1,0,2,2,12,0
+V2919,Middle East and Africa,0,1,0,0,4,7,6,0
+V2937,Americas,1,0,0,0,5,5,14,1
+V2958,Middle East and Africa,0,1,1,0,2,4,20,1
+V2989,Europe,1,1,1,1,0,4,24,1
+V3049,Europe,0,1,1,1,1,3,21,1
+V3061,Americas,1,0,0,0,5,3,14,0
+V3077,Middle East and Africa,1,0,0,0,3,4,10,0
+V3080,Middle East and Africa,0,1,1,1,3,2,23,0
+V3083,Asia-Pacific,0,0,0,0,4,4,9,1
+V3100,Middle East and Africa,1,0,0,0,5,7,10,1
+V3111,Asia-Pacific,0,0,0,0,3,2,9,1
+V3122,Middle East and Africa,0,0,0,0,3,7,6,1
+V3128,Americas,0,0,0,0,1,2,18,0
+V3137,Middle East and Africa,1,1,1,1,3,2,3,1
+V3164,Americas,0,0,0,0,1,5,18,0
+V3167,Europe,0,1,1,1,2,4,21,1
+V3199,Middle East and Africa,1,0,0,0,0,2,20,0
+V3200,Americas,1,0,0,0,2,3,7,0
+V3201,Middle East and Africa,1,1,1,1,6,2,3,1
+V3205,Middle East and Africa,0,0,0,1,0,4,20,1
+V3217,Americas,0,0,0,0,4,3,2,0
+V3269,Asia-Pacific,1,1,1,0,3,6,1,1
+V3276,Middle East and Africa,0,0,0,0,2,4,29,1
+V3300,Middle East and Africa,1,1,1,0,2,6,31,0
+V3306,Europe,0,0,0,0,3,4,17,1
+V3310,Asia-Pacific,0,1,0,0,8,6,9,1
+V3367,Europe,1,1,1,1,5,7,13,1
+V3420,Asia-Pacific,1,0,0,0,3,3,30,0
+V3424,Americas,0,1,0,0,1,2,18,1
+V3427,Europe,0,0,0,0,4,4,17,1
+V3450,Americas,1,1,1,1,2,4,26,1
+V3453,Middle East and Africa,0,1,1,1,5,5,23,0
+V3469,Middle East and Africa,0,1,0,0,1,2,29,0
+V3494,Middle East and Africa,1,0,0,1,3,1,23,1
+V3521,Europe,0,0,0,1,1,2,12,1
+V3532,Europe,0,0,0,0,1,2,11,1
+V3534,Middle East and Africa,1,1,1,1,3,3,3,1
+V3548,Europe,1,1,1,1,2,2,24,0
+V3560,Asia-Pacific,0,0,0,0,2,5,22,0
+V3620,Middle East and Africa,0,1,1,1,2,4,31,0
+V3641,Europe,1,0,0,1,3,2,16,1
+V3658,Middle East and Africa,0,1,0,0,6,3,6,0
+V3686,Asia-Pacific,1,1,1,1,5,4,5,0
+V3691,Asia-Pacific,1,1,1,0,2,5,32,0
+V3715,Europe,1,1,0,0,1,4,12,0
+V3736,Europe,1,1,0,0,3,4,27,0
+V3785,Middle East and Africa,1,1,0,1,3,1,23,0
+V3787,Middle East and Africa,0,1,0,1,3,5,10,1
+V3803,Americas,0,1,0,0,2,2,18,1
+V3806,Europe,1,1,1,1,4,2,13,1
+V3815,Americas,1,0,0,0,2,6,7,0
+V3825,Europe,1,1,1,1,4,2,13,0
+V3826,Asia-Pacific,1,1,1,1,2,2,28,0
+V3836,Middle East and Africa,0,0,0,1,5,2,10,1
+V3840,Asia-Pacific,1,1,0,1,3,4,1,0
+V3841,Asia-Pacific,0,1,1,0,3,3,30,1
+V3878,Middle East and Africa,1,1,1,1,4,5,3,0
+V3889,Americas,0,1,1,1,4,4,19,1
+V3911,Asia-Pacific,0,0,0,0,1,2,22,1
+V3941,Asia-Pacific,0,0,0,0,4,4,9,0
+V3943,Europe,1,1,0,0,5,6,27,1
+V3944,Europe,1,1,1,0,6,6,16,1
+V3961,Europe,0,1,0,0,3,3,17,1
+V3969,Americas,0,1,1,1,3,2,19,1
+V4017,Asia-Pacific,0,0,0,0,1,3,22,1
+V4114,Europe,1,1,1,1,4,3,13,1
+V4116,Europe,1,0,0,1,6,6,16,1
+V4127,Middle East and Africa,0,0,0,0,3,3,6,1
+V4138,Asia-Pacific,1,1,1,0,1,3,32,0
+V4140,Middle East and Africa,1,1,1,1,5,2,3,0
+V4146,Middle East and Africa,0,0,0,0,6,3,6,0
+V4157,Asia-Pacific,1,1,0,0,3,1,30,0
+V4186,Middle East and Africa,1,1,1,0,1,2,31,1
+V4193,Europe,0,1,0,0,3,3,17,1
+V4200,Europe,0,0,0,0,5,6,17,0
+V4205,Europe,1,1,1,1,5,5,13,0
+V4209,Americas,1,1,0,0,5,6,14,1
+V4210,Middle East and Africa,1,1,1,1,1,3,25,1
+V4236,Europe,1,1,1,0,5,5,16,0
+V4256,Americas,0,1,0,1,3,5,14,0
+V4258,Middle East and Africa,0,1,1,1,1,1,31,1
+V4260,Europe,1,1,0,1,2,6,21,0
+V4279,Americas,0,0,0,1,0,5,7,1
+V4286,Europe,1,0,0,0,2,5,12,0
+V4298,Asia-Pacific,0,0,0,0,0,2,22,0
+V4351,Asia-Pacific,0,0,0,0,1,5,22,0
+V4363,Middle East and Africa,0,1,1,1,2,4,31,1
+V4372,Americas,1,1,1,0,1,1,4,1
+V4377,Middle East and Africa,0,0,0,0,0,4,29,1
+V4387,Asia-Pacific,0,0,0,0,0,5,22,0
+V4393,Asia-Pacific,0,0,0,0,4,7,9,1
+V4395,Europe,1,0,0,0,4,4,27,0
+V4455,Middle East and Africa,0,0,0,0,3,2,6,0
+V4463,Middle East and Africa,0,0,0,0,3,4,6,0
+V4490,Asia-Pacific,0,0,0,0,1,1,22,0
+V4534,Asia-Pacific,1,0,0,0,2,2,15,1
+V4574,Middle East and Africa,1,1,1,1,2,5,25,1
+V4590,Asia-Pacific,0,0,0,0,0,2,22,0
+V4601,Middle East and Africa,1,0,0,1,5,6,23,0
+V4626,Middle East and Africa,1,1,1,1,1,1,25,1
+V4660,Middle East and Africa,1,1,1,0,2,4,31,1
+V4681,Europe,1,0,0,1,1,2,21,1
+V4697,Europe,0,1,1,0,5,4,27,1
+V4713,Middle East and Africa,1,1,1,1,1,2,25,0
+V4738,Asia-Pacific,1,1,1,0,2,9,32,1
+V4753,Asia-Pacific,1,0,0,1,4,3,1,0
+V4755,Americas,1,1,1,1,3,5,8,0
+V4770,Asia-Pacific,0,0,0,0,1,5,22,0
+V4820,Americas,0,0,0,0,1,3,18,0
+V4863,Middle East and Africa,0,0,0,0,3,4,6,1
+V4871,Americas,1,0,0,0,2,4,7,1
+V4880,Americas,1,1,1,0,0,2,4,1
+V4894,Europe,1,1,1,1,3,4,13,0
+V4922,Americas,1,1,1,1,5,7,8,1
+V4924,Middle East and Africa,1,1,1,1,5,4,3,0
+V4935,Europe,1,1,1,0,2,3,21,0
+V4943,Asia-Pacific,1,1,1,1,3,2,5,0
+V4984,Middle East and Africa,0,0,0,1,2,3,20,0
+V5015,Europe,1,1,1,0,4,5,16,1
+V5027,Middle East and Africa,1,0,0,0,3,4,10,1
+V5036,Middle East and Africa,1,1,1,1,6,1,3,1
+V5037,Europe,0,0,0,1,2,2,12,1
+V5068,Middle East and Africa,0,0,0,1,1,3,20,1
+V5085,Asia-Pacific,0,0,0,1,3,2,30,0
+V5090,Europe,0,0,0,0,2,1,11,0
+V5155,Europe,0,0,0,0,2,1,11,0
+V5160,Middle East and Africa,0,1,0,0,3,4,6,1
+V5163,Middle East and Africa,1,1,0,0,4,3,10,0
+V5164,Middle East and Africa,0,1,1,0,1,2,20,0
+V5166,Middle East and Africa,0,1,0,0,3,3,6,1
+V5179,Middle East and Africa,1,1,0,0,1,4,20,1
+V5202,Europe,1,0,0,0,1,4,12,0
+V5206,Middle East and Africa,0,0,0,1,3,3,10,0
+V5214,Middle East and Africa,0,1,0,0,2,2,29,1
+V5220,Europe,1,1,1,0,2,6,21,0
+V5247,Europe,0,1,0,0,1,4,11,0
+V5254,Americas,0,1,1,1,2,4,4,0
+V5274,Asia-Pacific,1,0,0,0,3,4,30,0
+V5314,Middle East and Africa,1,0,0,0,2,6,20,1
+V5349,Asia-Pacific,0,0,0,0,3,2,9,0
+V5405,Middle East and Africa,0,1,0,1,5,5,10,0
+V5408,Americas,0,0,0,0,2,4,18,0
+V5457,Middle East and Africa,1,1,0,0,2,5,20,1
+V5463,Americas,0,0,0,0,2,5,18,0
+V5477,Europe,1,1,0,1,0,5,21,1
+V5517,Asia-Pacific,0,0,0,0,1,3,22,0
+V5552,Europe,1,0,0,1,1,3,21,1
+V5569,Americas,0,1,0,1,2,3,7,1
+V5591,Middle East and Africa,1,1,1,0,0,5,31,0
+V5632,Europe,0,0,0,0,2,5,11,0
+V5675,Middle East and Africa,1,0,0,0,3,1,10,1
+V5684,Middle East and Africa,1,1,0,0,2,4,20,0
+V5687,Middle East and Africa,0,0,0,0,1,2,29,0
+V5703,Asia-Pacific,0,1,0,1,2,5,15,1
+V5712,Europe,1,0,0,0,6,1,27,1
+V5732,Middle East and Africa,0,0,0,0,3,5,6,1
+V5755,Europe,1,0,0,1,3,5,16,1
+V5835,Middle East and Africa,1,0,0,1,5,8,23,1
+V5888,Asia-Pacific,0,0,0,0,1,2,22,1
+V5890,Americas,1,0,0,0,2,2,7,0
+V5891,Asia-Pacific,0,0,0,0,4,3,9,0
+V5905,Europe,1,0,0,0,3,4,27,1
+V5910,Middle East and Africa,1,1,0,1,5,1,23,0
+V5916,Europe,0,0,0,0,1,4,11,1
+V5923,Asia-Pacific,0,1,1,1,2,3,32,1
+V5925,Asia-Pacific,1,0,0,1,4,3,1,1
+V5934,Middle East and Africa,1,0,0,0,3,2,10,1
+V5951,Europe,0,1,0,1,4,4,27,0
+V5989,Middle East and Africa,0,0,0,0,0,3,29,0
+V6030,Europe,1,1,1,0,4,4,16,0
+V6035,Europe,0,0,0,0,3,4,17,0
+V6062,Americas,0,1,1,1,3,6,19,1
+V6066,Europe,1,1,0,1,3,2,16,0
+V6081,Middle East and Africa,1,0,0,0,0,3,20,0
+V6126,Americas,0,0,0,0,1,4,18,0
+V6155,Middle East and Africa,1,1,1,1,4,3,3,0
+V6210,Middle East and Africa,0,1,0,0,2,3,29,1
+V6219,Americas,1,1,1,0,7,4,19,1
+V6220,Americas,1,1,1,0,2,3,4,1
+V6228,Americas,1,1,1,1,2,3,26,0
+V6240,Asia-Pacific,0,1,0,0,2,2,22,1
+V6249,Asia-Pacific,0,1,0,0,2,3,22,1
+V6263,Europe,1,0,0,1,1,2,21,0
+V6289,Europe,1,1,1,0,1,2,21,0
+V6306,Europe,0,1,0,0,1,2,11,0
+V6394,Middle East and Africa,1,1,1,0,4,3,23,1
+V6395,Europe,1,1,0,1,3,3,16,1
+V6397,Asia-Pacific,1,1,0,1,2,3,32,0
+V6404,Asia-Pacific,1,1,1,1,2,1,28,0
+V6423,Middle East and Africa,1,0,0,1,3,4,23,1
+V6432,Europe,1,1,1,1,7,3,13,0
+V6469,Middle East and Africa,0,0,0,0,1,4,29,0
+V6497,Asia-Pacific,0,1,1,0,0,5,15,1
+V6498,Asia-Pacific,0,0,0,0,1,6,22,1
+V6511,Middle East and Africa,0,1,1,1,1,5,31,1
+V6547,Middle East and Africa,0,1,1,0,1,2,20,1
+V6567,Middle East and Africa,0,0,0,0,3,3,6,0
+V6568,Europe,0,0,0,0,0,1,11,1
+V6585,Europe,0,1,0,1,1,2,12,0
+V6662,Americas,1,1,0,1,3,3,19,1
+V6687,Americas,1,1,1,1,3,1,8,0
+V6690,Europe,0,1,1,1,5,2,16,0
+V6712,Asia-Pacific,0,0,0,0,0,5,22,1
+V6723,Middle East and Africa,1,0,0,0,2,4,20,1
+V6745,Middle East and Africa,0,0,0,0,2,6,29,0
+V6749,Middle East and Africa,0,1,1,1,3,5,23,0
+V6791,Europe,0,0,0,0,1,3,11,1
+V6805,Middle East and Africa,1,1,1,1,5,4,3,1
+V6806,Americas,0,0,0,0,1,5,18,0
+V6810,Middle East and Africa,0,0,0,0,3,4,6,1
+V6834,Americas,1,0,0,1,4,4,19,0
+V6837,Asia-Pacific,0,0,0,0,1,4,22,1
+V6851,Europe,0,1,0,0,3,3,17,0
+V6861,Middle East and Africa,0,0,0,0,2,6,29,0
+V6867,Americas,1,1,1,1,4,4,8,1
+V6877,Asia-Pacific,1,1,1,1,3,3,5,0
+V6903,Europe,0,1,0,1,2,4,12,1
+V6904,Europe,0,1,1,1,5,3,16,0
+V6913,Americas,0,0,0,0,1,6,18,1
+V6917,Asia-Pacific,0,1,1,0,3,4,30,1
+V6935,Europe,1,1,1,1,0,6,24,1
+V6960,Asia-Pacific,1,1,1,1,1,3,28,1
+V7070,Middle East and Africa,1,0,0,0,1,5,20,1
+V7072,Middle East and Africa,0,0,0,0,2,1,29,0
+V7079,Americas,0,1,1,1,5,1,19,1
+V7110,Americas,1,1,0,1,3,5,19,0
+V7175,Americas,0,0,0,0,4,4,2,1
+V7182,Europe,1,1,0,0,6,6,27,0
+V7203,Middle East and Africa,1,1,1,0,5,2,23,1
+V7207,Middle East and Africa,0,0,0,0,1,7,29,0
+V7230,Europe,1,1,1,1,5,1,13,0
+V7245,Middle East and Africa,1,0,0,1,4,2,23,0
+V7247,Europe,1,0,0,1,4,4,16,1
+V7251,Europe,0,0,0,0,3,4,17,0
+V7270,Asia-Pacific,1,0,0,0,2,5,15,1
+V7271,Europe,0,1,0,0,3,6,17,1
+V7291,Europe,0,0,0,0,0,3,11,0
+V7298,Americas,1,0,0,1,7,2,19,0
+V7304,Middle East and Africa,1,0,0,0,5,5,10,0
+V7322,Asia-Pacific,1,0,0,1,4,3,1,0
+V7323,Europe,0,0,0,0,4,2,17,1
+V7369,Americas,1,1,0,1,4,3,19,0
+V7387,Asia-Pacific,0,1,0,0,3,3,9,0
+V7393,Asia-Pacific,1,1,1,1,2,2,28,1
+V7410,Americas,1,0,0,1,2,3,4,1
+V7420,Europe,1,1,1,1,3,3,13,1
+V7436,Asia-Pacific,1,1,0,1,3,5,1,1
+V7463,Europe,1,1,1,1,2,7,24,0
+V7476,Americas,0,1,0,0,1,7,18,0
+V7518,Americas,0,0,0,1,0,4,7,0
+V7571,Europe,1,1,1,0,3,3,16,1
+V7583,Europe,1,1,1,0,2,2,21,1
+V7586,Europe,0,1,0,0,0,4,11,0
+V7592,Asia-Pacific,1,0,0,0,2,4,15,0
+V7598,Asia-Pacific,1,1,1,0,5,7,1,1
+V7608,Middle East and Africa,1,1,1,0,5,2,23,1
+V7622,Middle East and Africa,0,1,0,1,3,3,10,0
+V7646,Europe,1,1,1,1,3,6,13,0
+V7647,Europe,0,1,1,1,5,3,16,1
+V7690,Middle East and Africa,0,0,0,1,3,5,10,0
+V7700,Middle East and Africa,0,0,0,0,2,6,29,1
+V7717,Middle East and Africa,0,1,1,1,3,1,23,1
+V7720,Middle East and Africa,1,1,1,1,1,2,25,0
+V7758,Middle East and Africa,0,0,0,0,1,3,29,1
+V7816,Asia-Pacific,0,0,0,0,1,2,22,0
+V7826,Asia-Pacific,1,0,0,0,1,4,15,1
+V7834,Middle East and Africa,0,0,0,1,1,3,20,1
+V7839,Americas,0,0,0,0,4,4,2,0
+V7840,Middle East and Africa,0,0,0,0,3,1,6,0
+V7845,Middle East and Africa,1,0,0,0,4,2,10,0
+V7859,Asia-Pacific,1,1,1,1,2,3,28,0
+V7880,Asia-Pacific,1,0,0,0,2,4,15,1
+V7887,Middle East and Africa,1,0,0,0,3,4,10,0
+V7889,Middle East and Africa,0,0,0,0,0,6,29,1
+V7923,Americas,1,0,0,0,1,2,7,0
+V7941,Asia-Pacific,0,0,0,0,2,6,22,1
+V7947,Middle East and Africa,0,0,0,1,2,2,20,0
+V7981,Middle East and Africa,0,0,0,0,2,5,29,0
+V7994,Middle East and Africa,1,1,1,1,5,4,3,0
+V8016,Middle East and Africa,0,0,0,0,0,3,29,1
+V8025,Middle East and Africa,1,0,0,1,2,6,31,1
+V8072,Middle East and Africa,1,1,1,1,10,4,3,1
+V8076,Americas,1,0,0,1,5,2,19,1
+V8083,Asia-Pacific,0,1,1,0,3,2,30,0
+V8113,Asia-Pacific,1,0,0,0,3,5,30,1
+V8120,Americas,0,0,0,0,1,3,18,1
+V8121,Middle East and Africa,0,0,0,0,1,3,29,0
+V8138,Americas,0,1,0,0,1,4,18,1
+V8144,Asia-Pacific,0,0,0,0,0,2,22,0
+V8151,Middle East and Africa,0,1,1,0,2,4,20,0
+V8187,Middle East and Africa,1,1,0,1,2,5,31,0
+V8234,Asia-Pacific,0,0,0,0,4,4,9,1
+V8248,Europe,1,0,0,1,7,4,16,0
+V8253,Middle East and Africa,0,1,1,0,1,4,20,1
+V8268,Asia-Pacific,1,1,0,1,4,5,1,1
+V8275,Europe,1,1,0,1,2,6,21,0
+V8285,Americas,0,0,0,0,0,2,18,1
+V8308,Middle East and Africa,0,1,1,1,4,5,23,0
+V8309,Europe,0,1,1,0,2,1,12,1
+V8314,Middle East and Africa,1,0,0,1,4,6,23,0
+V8317,Europe,0,1,1,0,3,2,27,1
+V8333,Europe,0,0,0,0,1,6,11,1
+V8341,Middle East and Africa,0,0,0,0,1,3,29,0
+V8349,Americas,1,1,0,0,4,3,14,0
+V8351,Americas,1,0,0,1,4,4,19,0
+V8368,Middle East and Africa,0,0,0,0,0,4,29,1
+V8388,Asia-Pacific,0,1,1,0,3,2,30,1
+V8394,Europe,1,0,0,1,1,1,21,0
+V8398,Middle East and Africa,1,0,0,0,0,4,20,0
+V8435,Americas,1,1,1,1,3,3,8,1
+V8458,Middle East and Africa,0,0,0,0,3,3,6,0
+V8473,Americas,0,0,0,0,3,3,2,0
+V8520,Middle East and Africa,0,0,0,0,1,6,29,0
+V8526,Middle East and Africa,1,0,0,0,3,2,10,1
+V8537,Asia-Pacific,0,0,0,0,3,4,9,1
+V8539,Middle East and Africa,0,0,0,0,1,4,29,1
+V8542,Middle East and Africa,0,1,1,1,1,8,31,1
+V8546,Middle East and Africa,0,0,0,0,2,4,29,0
+V8564,Middle East and Africa,1,1,1,1,4,3,3,0
+V8592,Middle East and Africa,1,1,1,1,3,6,3,1
+V8595,Asia-Pacific,0,1,0,1,3,3,30,1
+V8626,Europe,1,1,1,1,4,3,13,1
+V8637,Asia-Pacific,0,0,0,0,4,3,9,0
+V8692,Europe,0,0,0,1,1,4,12,0
+V8699,Middle East and Africa,1,1,1,0,4,3,23,1
+V8705,Americas,1,1,1,0,5,5,19,0
+V8710,Middle East and Africa,1,0,0,0,1,4,20,0
+V8722,Asia-Pacific,0,1,0,0,5,1,9,1
+V8734,Middle East and Africa,0,0,0,0,1,5,29,1
+V8744,Americas,0,0,0,0,0,3,18,1
+V8748,Asia-Pacific,0,1,1,0,1,3,15,1
+V8756,Americas,1,1,0,1,0,2,4,0
+V8779,Asia-Pacific,1,0,0,0,4,6,30,0
+V8787,Asia-Pacific,0,0,0,1,2,5,15,0
+V8798,Asia-Pacific,1,1,1,1,5,6,5,1
+V8827,Americas,0,0,0,0,0,1,18,1
+V8869,Americas,0,1,0,1,3,3,14,1
+V8881,Europe,0,1,0,1,6,3,27,1
+V8960,Middle East and Africa,1,0,0,1,7,4,23,1
+V8963,Asia-Pacific,1,1,1,1,2,3,28,1
+V8979,Americas,1,1,1,1,9,4,8,0
+V8986,Americas,1,0,0,1,4,3,19,0
+V8993,Asia-Pacific,0,1,0,0,0,4,22,0
+V8997,Americas,1,1,1,1,2,6,26,1
+V9013,Europe,0,0,0,0,1,3,11,1
+V9014,Americas,0,1,0,1,5,6,14,0
+V9038,Middle East and Africa,0,0,0,1,1,5,20,1
+V9047,Middle East and Africa,1,1,1,1,4,3,3,0
+V9055,Middle East and Africa,0,0,0,0,3,3,6,1
+V9063,Asia-Pacific,1,1,0,0,2,4,15,1
+V9071,Asia-Pacific,0,0,0,0,3,4,9,0
+V9074,Asia-Pacific,0,1,1,0,1,1,15,1
+V9120,Middle East and Africa,1,1,0,1,0,4,31,1
+V9134,Europe,0,0,0,0,1,4,11,1
+V9137,Middle East and Africa,0,0,0,0,3,3,6,0
+V9144,Middle East and Africa,0,1,1,0,0,5,20,1
+V9199,Asia-Pacific,0,0,0,0,2,3,22,1
+V9215,Middle East and Africa,0,0,0,0,1,4,29,1
+V9225,Asia-Pacific,1,0,0,0,1,4,15,0
+V9239,Americas,0,1,1,0,3,7,14,0
+V9261,Middle East and Africa,1,0,0,1,2,2,31,1
+V9262,Middle East and Africa,1,0,0,0,6,4,10,0
+V9285,Middle East and Africa,1,1,1,1,5,5,3,0
+V9307,Middle East and Africa,0,0,0,0,0,3,29,0
+V9386,Asia-Pacific,1,1,1,1,4,3,5,0
+V9414,Americas,0,0,0,1,3,1,14,1
+V9417,Middle East and Africa,0,0,0,0,1,3,29,0
+V9450,Asia-Pacific,0,1,0,1,3,5,30,0
+V9453,Middle East and Africa,1,1,1,0,1,2,31,0
+V9467,Asia-Pacific,1,1,1,1,3,6,5,1
+V9477,Asia-Pacific,0,0,0,1,2,1,15,0
+V9500,Middle East and Africa,1,1,1,0,4,3,23,0
+V9501,Americas,1,1,0,0,3,3,14,1
+V9511,Americas,0,0,0,0,2,3,18,0
+V9519,Americas,1,1,1,0,2,1,4,0
+V9530,Europe,0,0,0,0,1,4,11,0
+V9536,Asia-Pacific,0,0,0,0,3,3,9,1
+V9543,Middle East and Africa,0,1,0,1,4,5,10,1
+V9591,Asia-Pacific,0,0,0,0,1,4,22,1
+V9666,Europe,1,1,1,1,3,2,13,1
+V9706,Middle East and Africa,0,0,0,0,0,3,29,1
+V9710,Middle East and Africa,1,1,1,1,3,2,3,1
+V9732,Middle East and Africa,0,0,0,0,0,3,29,1
+V9733,Europe,1,1,1,0,6,4,16,0
+V9799,Europe,0,0,0,0,5,6,17,1
+V9822,Middle East and Africa,1,1,1,1,6,2,3,1
+V9838,Asia-Pacific,1,1,0,0,1,4,15,0
+V9850,Asia-Pacific,0,0,0,0,2,2,22,1
+V9867,Americas,1,1,1,1,2,4,26,0
+V9868,Asia-Pacific,1,1,0,1,2,5,32,1
+V9872,Asia-Pacific,0,1,1,0,0,4,15,1
+V9876,Asia-Pacific,1,1,1,1,6,2,5,0
+V9893,Asia-Pacific,0,0,0,0,2,5,22,1
+V9901,Middle East and Africa,0,0,0,0,2,3,29,1
+V9928,Asia-Pacific,1,1,1,0,1,5,32,1
+V9938,Middle East and Africa,0,0,0,1,1,4,20,0
+V9964,Middle East and Africa,1,0,0,0,2,4,20,0
+V9967,Americas,0,0,0,0,1,2,18,0
+V9969,Americas,0,1,0,0,0,3,18,1
+V9979,Middle East and Africa,0,0,0,1,1,4,20,1
+V9987,Asia-Pacific,0,0,0,0,0,2,22,1
+V9995,Middle East and Africa,1,0,0,0,3,4,10,1

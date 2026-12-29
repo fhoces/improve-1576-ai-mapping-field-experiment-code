@@ -1,0 +1,6 @@
+same: madeup-demo/result.json
+same: madeup-demo/choices.tsv
+same: checks.txt
+same: planted.txt
+same: made-up ventures.csv
+same: made-up weekly_reports.csv

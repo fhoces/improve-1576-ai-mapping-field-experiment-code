@@ -1,0 +1,29 @@
+check	ours	other	result
+T1 coefficient vs independent, seed 1	0.074477619462	0.074477619462	passed
+T1 HC1 SE vs hand-built sandwich, seed 1	0.042306427175	0.042306427175	passed
+T1 control mean vs independent, seed 1	0.574468085106	0.574468085106	passed
+T4 N vs Week 10 reports with a count, seed 1	473	473	passed
+T4 strata count vs independent, seed 1	32	32	passed
+T2 HC1 vs statsmodels cluster by firm, seed 1	0.042306427175	0.042306427175	passed
+T2 coefficient vs statsmodels, seed 1	0.074477619462	0.074477619462	passed
+T2 R2 vs statsmodels, seed 1	0.186997	0.186997	passed
+T1 coefficient vs independent, seed 2	0.033285466152	0.033285466152	passed
+T1 HC1 SE vs hand-built sandwich, seed 2	0.042761241388	0.042761241388	passed
+T1 control mean vs independent, seed 2	0.539094650206	0.539094650206	passed
+T4 N vs Week 10 reports with a count, seed 2	481	481	passed
+T4 strata count vs independent, seed 2	32	32	passed
+T2 HC1 vs statsmodels cluster by firm, seed 2	0.042761241388	0.042761241388	passed
+T2 coefficient vs statsmodels, seed 2	0.033285466152	0.033285466152	passed
+T2 R2 vs statsmodels, seed 2	0.175843	0.175843	passed
+T1 coefficient vs independent, seed 3	0.059635123469	0.059635123469	passed
+T1 HC1 SE vs hand-built sandwich, seed 3	0.040431965648	0.040431965648	passed
+T1 control mean vs independent, seed 3	0.617021276596	0.617021276596	passed
+T4 N vs Week 10 reports with a count, seed 3	478	478	passed
+T4 strata count vs independent, seed 3	32	32	passed
+T2 HC1 vs statsmodels cluster by firm, seed 3	0.040431965648	0.040431965648	passed
+T2 coefficient vs statsmodels, seed 3	0.059635123469	0.059635123469	passed
+T2 R2 vs statsmodels, seed 3	0.207295	0.207295	passed
+T3 mean estimate vs true effect (300 samples; band 3 MC s.e. = 0.0074)	0.0569	0.0578	passed
+T3 coverage of the 95 percent interval (band 0.92 to 0.98)	0.940	0.950	passed
+T5 printed 0.110 / 0.626 in percent, rounded, vs printed 18	17.57	18	passed
+T5 printed coefficient in points, rounded, vs printed 11	11.0	11	passed

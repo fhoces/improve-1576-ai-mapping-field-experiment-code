@@ -1,0 +1,12 @@
+Each switch's other option, run on the made-up demo files (seed 20261229). Made-up data: these numbers say only that each switch runs.
+defaults                                  coef 0.0842 se 0.0414 N 472 control mean 0.5556
+strata_source          stored             coef 0.0842 se 0.0414 N 472 control mean 0.5556
+attrition              carry_forward      coef 0.0719 se 0.0393 N 515 control mean 0.5664
+controls               ['has_customers_bl'] coef 0.0496 se 0.0361 N 472 control mean 0.5556
+se_type                HC0                coef 0.0842 se 0.0399 N 472 control mean 0.5556
+se_type                HC2                coef 0.0842 se 0.0412 N 472 control mean 0.5556
+se_type                HC3                coef 0.0842 se 0.0426 N 472 control mean 0.5556
+se_type                cluster_stratum    coef 0.0842 se 0.0482 N 472 control mean 0.5556
+control_mean_sample    all_control        coef 0.0842 se 0.0414 N 472 control mean 0.5556
+customers_threshold    2                  coef 0.0723 se 0.0407 N 472 control mean 0.5128
+outcome_week           7                  coef 0.0961 se 0.0404 N 454 control mean 0.5455

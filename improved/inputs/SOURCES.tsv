@@ -1,0 +1,4 @@
+file	public address	date	sha256
+ventures.csv (venture file: 515 ventures, baseline answers, stratum, treatment)	none: private to the authors (AI Founder Sprint, INSEAD); no package published	not obtained (2026-12-29)	none
+weekly_reports.csv (weekly progress reports, weeks 1 to 7 and 10, number of customers)	none: private to the authors	not obtained (2026-12-29)	none
+1.pdf (the paper, INSEAD Working Paper 2026/20/STR, March 30, 2026; read only, not an input of the code)	https://www.insead.edu/faculty-research/publications/working-papers/mapping-ai-production-a-field-experiment-firm (saved copy of the census project)	2026-12-23	ee1b43a212cda351640f2cfe9d5e29faf8a244c81b8bedc389666ab4a34a2c95

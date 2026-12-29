@@ -1,0 +1,7 @@
+planted error	pipeline with the error	independent computation	result
+no error planted	coef 0.046727, N 485	coef 0.046727, N 485	passed (tests pass)
+P1 wrong filter: Week 7 in place of Week 10	coef 0.037938, N 437	coef 0.046727, N 485	caught
+P2 wrong merge key: join by row position	coef -0.000670, N 485	coef 0.046727, N 485	caught
+P3 wrong threshold: count of 0 or more	coef -0.000000, N 485	coef 0.046727, N 485	caught
+P4 wrong aggregation: no strata fixed effects	coef 0.048134, N 485	coef 0.046727, N 485	caught
+P5 wrong stratum: has customers in place of has investment	STOP: stored strata disagree with strata rebuilt from baseline columns (section 3.2.1)	coef 0.046727, N 485	caught

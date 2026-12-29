@@ -1,0 +1,26 @@
+{
+  "_about": "Switches for Table 4, column 3 (Has Customers) of Kim, Kim and Koning (2026). Each switch and its place in the paper is listed in out/choices.tsv. Column names are those of the made-up test files: change them to the names in the authors' files.",
+  "venture_file": "ventures.csv",
+  "weekly_file": "weekly_reports.csv",
+  "columns": {
+    "venture_id": "venture_id",
+    "region": "region",
+    "launched_bl": "product_launched_bl",
+    "revenue_bl": "has_revenue_bl",
+    "investment_bl": "has_investment_bl",
+    "ai_use_cases_bl": "ai_use_cases_bl",
+    "stratum": "stratum",
+    "treatment": "treatment",
+    "week": "week",
+    "customers": "num_customers"
+  },
+  "strata_source": "rebuild",
+  "ai_high_cutoff": 3,
+  "outcome_week": 10,
+  "customers_threshold": 1,
+  "attrition": "drop",
+  "item_blank": "drop",
+  "controls": [],
+  "se_type": "HC1",
+  "control_mean_sample": "estimation"
+}
