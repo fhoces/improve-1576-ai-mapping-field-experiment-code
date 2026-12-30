@@ -5,14 +5,14 @@
 | Study | Mapping AI into Production: A Field Experiment on Firm Performance |
 | Authors | Hyunjin Kim, Dahyeon Kim and Rembrand Koning, 2026 |
 | Version used | INSEAD Working Paper 2026/20/STR, March 30, 2026, https://www.insead.edu/faculty-research/publications/working-papers/mapping-ai-production-a-field-experiment-firm |
-| Census score before | 3 of 7: method described in detail; no code or data published |
-| Census score after | 4 of 7: the code now exists; it cannot run on the authors' data, which are private; mark "our code, never run on the authors' data" |
+| Census score before | 2 of 6: method described in detail; no code or data published |
+| Census score after | 3 of 6: the code now exists; it cannot run on the authors' data, which are private; mark "our code, never run on the authors' data" |
 | Date | 29 December 2026 |
 | Done by | Opus 5.5 (search, code and tests), under the census project's improvement protocol |
 | Cost | 3.90 dollars at API list prices: 2.27 for the searches, the code and its checks and 1.63 for the second check and this repository |
 
 ## 1. Summary
-The paper describes its experiment and its regressions in detail, and no code or data have been published: the startups' weekly answers are private. This improvement adds Python code, written from the paper, for its main result: Table 4, column 3, where startups shown how other firms reorganized their work around AI are 11 percentage points (standard error 4.1) more likely to have customers at Week 10, on a control mean of 62.6 percent, which the paper reports as 18 percent more likely. **It has no result: it has never been run on the authors' data, and the made-up files it was tested on give no number of the paper.** The score moves from 3 to 4 because the code now exists, and for no other reason.
+The paper describes its experiment and its regressions in detail, and no code or data have been published: the startups' weekly answers are private. This improvement adds Python code, written from the paper, for its main result: Table 4, column 3, where startups shown how other firms reorganized their work around AI are 11 percentage points (standard error 4.1) more likely to have customers at Week 10, on a control mean of 62.6 percent, which the paper reports as 18 percent more likely. **It has no result: it has never been run on the authors' data, and the made-up files it was tested on give no number of the paper.** The score moves from 2 to 3 because the code now exists, and for no other reason.
 
 ## 2. What the authors published
 The paper has no data statement and no link to code or data. On 23 December 2026 the census project searched GitHub, Zenodo, Hugging Face, openICPSR and ICPSR (nothing), and the pages of the publisher and of the three authors were seen in a browser (no data or code). On 29 December 2026 seven more requests were made: two GitHub searches, the DataCite index (which covers openICPSR, Harvard Dataverse, ICPSR and Zenodo), the research page of Hyunjin Kim's own site (the paper is listed as "April 2026, R&R, Management Science", linked to SSRN only), the AEA RCT Registry entry of the experiment (AEARCTR-0016746: outcomes, strata and design, no analysis plan file, no data), and Zenodo (nothing). The search services of OSF and Harvard Dataverse refuse automated requests and were not tried again. The April 2026 version named on the author's site is on SSRN, which the census project does not open; this report rests on the March 2026 version.
